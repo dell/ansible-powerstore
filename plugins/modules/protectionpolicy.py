@@ -724,13 +724,6 @@ class PowerstoreProtectionpolicy(object):
             self.get_protection_policy_details(policy_id=prot_pol_id)
         self.module.exit_json(**result)
 
-        '''display details of protection policy'''
-        if prot_pol_id and state == "present":
-            result['changed'] = False
-            result['protectionpolicy_details'] = protection_pol
-
-        self.module.exit_json(**result)
-
 
 def get_powerstore_protectionpolicy_parameters():
     """This method provides the parameters required for the
