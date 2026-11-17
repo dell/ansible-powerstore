@@ -1,3 +1,4 @@
 PyPowerStore==3.5.1
-urllib3>=2.7.0
+urllib3>=2.8.0
+certifi>=2026.10.23
 
