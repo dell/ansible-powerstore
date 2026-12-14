@@ -1,5 +1,6 @@
 #!/usr/bin/python
-# Copyright: (c) 2024, Dell Technologies
+# Copyright © 2026 Dell Inc. or its subsidiaries. All Rights Reserved.
+# Copyright: (c) 2024-2026, Dell Technologies
 # GNU General Public License v3.0+ (see COPYING or https://www.gnu.org/licenses/gpl-3.0.txt)
 
 from __future__ import absolute_import, division, print_function
@@ -722,13 +723,6 @@ class PowerstoreProtectionpolicy(object):
         result['changed'] = changed
         result['protectionpolicy_details'] = \
             self.get_protection_policy_details(policy_id=prot_pol_id)
-        self.module.exit_json(**result)
-
-        '''display details of protection policy'''
-        if prot_pol_id and state == "present":
-            result['changed'] = False
-            result['protectionpolicy_details'] = protection_pol
-
         self.module.exit_json(**result)
 
 
