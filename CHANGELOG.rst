@@ -288,7 +288,7 @@ Minor Changes
 
 - Host module is enhanced to provide support for NVMe initiators.
 - Info module is enhanced to list certificates, AD/LDAP providers and security configuration.
-- Names of previously released modules have been changed from dellemc_powerstore_\<module name> to \<module name>.
+- Names of previously released modules have been changed from ``dellemc_powerstore_<module name>`` to ``<module name>``.
 
 New Modules
 -----------
