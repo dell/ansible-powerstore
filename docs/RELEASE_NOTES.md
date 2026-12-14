@@ -1,6 +1,6 @@
 **Ansible Modules for Dell Technologies PowerStore**
 =========================================
-### Release Notes 3.9.0
+### Release Notes 3.9.1
 
 >   © 2026 Dell Inc. or its subsidiaries. All rights reserved. Dell,
 >   and other trademarks are trademarks of Dell Inc. or its
@@ -29,6 +29,7 @@ Table 1. Revision history
 
 | Revision | Date         | Description                                               |
 |----------|--------------|-----------------------------------------------------------|
+| 05       | December 2026 | Ansible Modules for Dell PowerStore 3.9.1 |
 | 04       | June 2026 | Ansible Modules for Dell PowerStore 3.9.0 |
 | 03       | March 2026 | Ansible Modules for Dell PowerStore 3.8.1 |
 | 02       | May 2025 | Ansible Modules for Dell PowerStore 3.8.0 |
@@ -42,7 +43,14 @@ New features & enhancements
 ---------------------------
 This section describes the features or enhancements of the Ansible Modules for Dell PowerStore for this release.
 
-The Ansible Modules for Dell PowerStore release 3.9.0 provides the following enhancements:
+The Ansible Modules for Dell PowerStore release 3.9.1 provides the following enhancements:
+
+- Updated and verified to support PyPowerStore SDK version 3.5.1.
+- Updated the minimum versions of the urllib3 (2.8.0), certifi (2026.10.23) and setuptools (84.2.1) Python dependencies to address vulnerabilities reported by dependency scanning.
+- Pinned the GitHub Actions used in the CI workflows to full commit SHAs.
+- Removed unreachable code from the protectionpolicy module.
+
+Previous release (3.9.0) provided the following enhancements:
 
 - Added QoS Policy module for managing Quality of Service policies
 - Added File IO Limit Rule module for managing file-level IO limits

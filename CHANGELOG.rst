@@ -4,6 +4,27 @@ Dellemc.Powerstore Change Logs
 
 .. contents:: Topics
 
+v3.9.1
+======
+
+Release Summary
+---------------
+
+| Release Date: 2026-12-14
+| This release updates the PyPowerStore SDK to version 3.5.1 and includes dependency security updates.
+
+Minor Changes
+-------------
+
+- Updated and verified to support PyPowerStore SDK version 3.5.1.
+- Removed unreachable code from the protectionpolicy module.
+
+Security Fixes
+--------------
+
+- Updated the minimum versions of the urllib3 (2.8.0), certifi (2026.10.23) and setuptools (84.2.1) Python dependencies to address vulnerabilities reported by dependency scanning.
+- Pinned the GitHub Actions used in the CI workflows to full commit SHAs.
+
 v3.9.0
 ======
 

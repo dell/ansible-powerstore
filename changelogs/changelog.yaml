@@ -329,3 +329,18 @@ releases:
         name: file_io_limit_rule
         namespace: ''
     release_date: '2026-06-23'
+
+  3.9.1:
+    changes:
+      minor_changes:
+        - Updated and verified to support PyPowerStore SDK version 3.5.1.
+        - Removed unreachable code from the protectionpolicy module.
+      security_fixes:
+        - Updated the minimum versions of the urllib3 (2.8.0), certifi
+          (2026.10.23) and setuptools (84.2.1) Python dependencies to address
+          vulnerabilities reported by dependency scanning.
+        - Pinned the GitHub Actions used in the CI workflows to full commit
+          SHAs.
+      release_summary: This release updates the PyPowerStore SDK to version
+        3.5.1 and includes dependency security updates.
+    release_date: '2026-12-14'
