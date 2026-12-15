@@ -93,7 +93,7 @@ Published to Ansible Galaxy under the `dellemc` namespace. Uses the `PyPowerStor
 | Depends On | For |
 |------------|-----|
 | `PyPowerStore` ==3.5.1 | Platform Python SDK |
-| Ansible >= 2.15.0 | Ansible engine |
+| Ansible >= 2.16.0 | Ansible engine |
 
 ---
 

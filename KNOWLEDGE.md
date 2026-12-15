@@ -33,7 +33,7 @@ Create module file in `plugins/modules/`, add example playbook in `playbooks/mod
 SDK version mismatch is a blocking defect. Missing tombstone/redirect entry leaves deprecated module names unresolved. `verifycert: false` in production violates security constitution.
 
 ### What depends on it?
-`PyPowerStore` ==3.5.1, Ansible >= 2.15.0. Ordering: dependent resources must exist before referencing them.
+`PyPowerStore` ==3.5.1, Ansible >= 2.16.0. Ordering: dependent resources must exist before referencing them.
 
 ### What's undocumented?
 `powerstore_base.py` (base class), `configuration.py` (`ConfigurationSDK`), `provisioning.py`. Defaults to `NullHandler` — **no file is written by default**. File logging enabled via environment variable toggle (truthy values `1`/`true`/`yes`). Outlier compared to other storage collections.
