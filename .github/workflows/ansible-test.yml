@@ -55,11 +55,14 @@ jobs:
       matrix:
         python: ['3.11', '3.12', '3.13']
         ansible:
+          - stable-2.16
           - stable-2.17
           - stable-2.18
           - stable-2.19
           - devel
         exclude:
+          - ansible: stable-2.16
+            python: '3.13'
           - ansible: stable-2.17
             python: '3.13'
           - ansible: devel
@@ -93,11 +96,14 @@ jobs:
       matrix:
         python: ['3.11', '3.12', '3.13']
         ansible:
+          - stable-2.16
           - stable-2.17
           - stable-2.18
           - stable-2.19
           - devel
         exclude:
+          - ansible: stable-2.16
+            python: '3.13'
           - ansible: stable-2.17
             python: '3.13'
           - ansible: devel
